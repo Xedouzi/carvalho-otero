@@ -1,0 +1,11 @@
+{
+  "name": "carvalho-otero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "node gerar.mjs",
+    "ver": "node ferramentas/servir.mjs",
+    "previas": "node ferramentas/previas.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,5 @@
+[
+  { "id": "centro", "nome": "Centro", "placa": [-20, -20] },
+  { "id": "jardim-alvorada", "nome": "Jardim Alvorada", "placa": [-190, 400], "haste": [-190, 400, 250, "h"] },
+  { "id": "joao-berbel", "nome": "João Berbel", "placa": [-455, 185], "haste": [-455, -28, 213, "v"] }
+]

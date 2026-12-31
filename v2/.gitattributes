@@ -1,0 +1,11 @@
+# As páginas geradas ficam sempre iguais, em qualquer sistema
+index.html text eol=lf
+404.html text eol=lf
+imoveis/** text eol=lf
+img/*.svg text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf

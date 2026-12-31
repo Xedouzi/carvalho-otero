@@ -1,0 +1,21 @@
+{
+  "urlBase": "https://xedouzi.github.io/carvalho-otero/v2/",
+  "aparecerNoGoogle": false,
+  "nome": "Carvalho e Otero Imóveis",
+  "razaoSocial": "Carvalho e Otero Imóveis Ltda",
+  "cnpj": "47.364.887/0001-60",
+  "creci": "041475-J",
+  "whatsapp": { "numero": "5516993125005", "texto": "(16) 99312-5005" },
+  "telefone": { "numero": "+551639517020", "texto": "(16) 3951-7020" },
+  "instagram": "carvalhoeoteroimoveis",
+  "endereco": {
+    "rua": "Rua Fernando de Campos Rosa, 15-B, Sala A",
+    "referencia": "Praça do Itamarati",
+    "bairro": "Jardim Itapuã",
+    "cidade": "Cravinhos",
+    "uf": "SP",
+    "cep": "14140-000",
+    "latitude": -21.3389159,
+    "longitude": -47.7440558
+  }
+}

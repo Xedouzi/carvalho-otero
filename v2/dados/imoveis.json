@@ -1,0 +1,140 @@
+[
+  {
+    "id": "sala-comercial-centro",
+    "codigosAntigos": ["ykwooa"],
+    "status": "disponivel",
+    "negocio": "alugar",
+    "tipo": "comercial",
+    "categoria": "Sala comercial",
+    "bairro": "centro",
+    "publicado": "2026-09-16",
+    "preco": 1300,
+    "titulo": "Sala comercial no Centro",
+    "resumo": "Ar-condicionado, 2 lavabos",
+    "descricao": "Sala para atendimento ou escritório, com ar-condicionado e 2 lavabos. A copa é compartilhada.",
+    "ficha": { "Lavabos": "2", "Ar-condicionado": "Sim", "Copa": "Compartilhada" },
+    "conversa": "a sala comercial no Centro",
+    "tituloPagina": "Sala comercial para alugar no Centro de Cravinhos",
+    "descricaoPagina": "Sala comercial para alugar no Centro de Cravinhos por {preco}. Tem ar-condicionado, 2 lavabos e copa compartilhada. Agende uma visita.",
+    "fotos": [
+      { "arquivo": "sala-centro.webp", "descricao": "Fachada bege de prédio comercial de dois andares, com portas escuras no térreo e janelas de vidro no andar de cima" }
+    ]
+  },
+  {
+    "id": "casa-centro-3-dormitorios",
+    "status": "disponivel",
+    "negocio": "alugar",
+    "tipo": "casa",
+    "bairro": "centro",
+    "publicado": "2026-09-04",
+    "preco": 1800,
+    "maisIptu": true,
+    "titulo": "Casa de 3 dormitórios no Centro",
+    "resumo": "3 dormitórios, 1 banheiro, 2 vagas",
+    "descricao": "Casa no Centro de Cravinhos, com 3 dormitórios e 1 banheiro. A garagem comporta 2 carros e a lavanderia é coberta.",
+    "ficha": { "Dormitórios": "3", "Banheiro": "1", "Garagem": "2 carros", "Lavanderia": "Coberta" },
+    "conversa": "a casa de 3 dormitórios no Centro",
+    "tituloPagina": "Casa de 3 dormitórios para alugar no Centro de Cravinhos",
+    "descricaoPagina": "Casa para alugar no Centro de Cravinhos: 3 dormitórios, 1 banheiro, garagem para 2 carros e lavanderia coberta. {preco}.",
+    "fotos": [
+      { "arquivo": "casa-centro.webp", "descricao": "Área coberta da casa, com piso vermelho e escada com corrimão que leva a uma porta" }
+    ]
+  },
+  {
+    "id": "apartamento-terreo-centro",
+    "status": "disponivel",
+    "negocio": "comprar",
+    "tipo": "apartamento",
+    "andar": "Térreo",
+    "bairro": "centro",
+    "publicado": "2026-08-17",
+    "preco": 230000,
+    "titulo": "Apartamento térreo no Centro",
+    "resumo": "3 dormitórios, 2 banheiros, 1 vaga",
+    "descricao": "Apartamento térreo com quintal privativo, no Centro de Cravinhos. São 3 dormitórios, 2 banheiros e 1 vaga de garagem.",
+    "ficha": { "Dormitórios": "3", "Banheiros": "2", "Garagem": "1 vaga", "Quintal": "Privativo" },
+    "conversa": "o apartamento térreo no Centro",
+    "tituloPagina": "Apartamento térreo à venda no Centro de Cravinhos",
+    "descricaoPagina": "Apartamento térreo à venda no Centro de Cravinhos: 3 dormitórios, 2 banheiros, quintal privativo e 1 vaga. {preco}. Agende uma visita.",
+    "fotos": [
+      { "arquivo": "apto-centro.webp", "descricao": "Porta de entrada de madeira avermelhada, ao lado da escada do prédio" }
+    ]
+  },
+  {
+    "id": "casa-jardim-alvorada-2-dormitorios",
+    "status": "disponivel",
+    "negocio": "alugar",
+    "tipo": "casa",
+    "bairro": "jardim-alvorada",
+    "publicado": "2026-09-02",
+    "preco": 1500,
+    "maisIptu": true,
+    "titulo": "Casa de 2 dormitórios no Jardim Alvorada",
+    "resumo": "2 dormitórios, 2 banheiros, 2 vagas",
+    "descricao": "Casa no Jardim Alvorada, com 2 dormitórios, 2 banheiros e garagem para 2 carros.",
+    "ficha": { "Dormitórios": "2", "Banheiros": "2", "Garagem": "2 carros" },
+    "conversa": "a casa de 2 dormitórios no Jardim Alvorada",
+    "tituloPagina": "Casa para alugar no Jardim Alvorada, Cravinhos",
+    "descricaoPagina": "Casa para alugar no Jardim Alvorada, em Cravinhos: 2 dormitórios, 2 banheiros e garagem para 2 carros. {preco}. Agende uma visita.",
+    "fotos": [
+      { "arquivo": "casa-alvorada.webp", "descricao": "Lateral da casa com paredes verdes, corredor comprido e portão baixo de grade preta" }
+    ]
+  },
+  {
+    "id": "salao-comercial-jardim-alvorada",
+    "status": "disponivel",
+    "negocio": "alugar",
+    "tipo": "comercial",
+    "categoria": "Salão comercial",
+    "bairro": "jardim-alvorada",
+    "publicado": "2026-08-10",
+    "preco": 1700,
+    "titulo": "Salão comercial no Jardim Alvorada",
+    "resumo": "70 m², 1 banheiro",
+    "descricao": "Salão de 70 m² no Jardim Alvorada, com banheiro e espaço com pia.",
+    "ficha": { "Área": "70 m²", "Banheiro": "1", "Pia": "Sim" },
+    "conversa": "o salão comercial no Jardim Alvorada",
+    "tituloPagina": "Salão comercial para alugar no Jardim Alvorada, Cravinhos",
+    "descricaoPagina": "Salão comercial de 70 m² para alugar no Jardim Alvorada, em Cravinhos. Tem banheiro e espaço com pia. {preco}. Agende uma visita.",
+    "fotos": [
+      { "arquivo": "salao-alvorada.webp", "descricao": "Interior do salão vazio, com paredes brancas, piso claro e forro escuro com pontos de luz" }
+    ]
+  },
+  {
+    "id": "casa-com-piscina-joao-berbel",
+    "status": "disponivel",
+    "negocio": "comprar",
+    "tipo": "casa",
+    "bairro": "joao-berbel",
+    "publicado": "2026-08-20",
+    "preco": 360000,
+    "aceitaFinanciamento": true,
+    "titulo": "Casa com piscina no João Berbel",
+    "resumo": "3 dormitórios, 1 banheiro, 2 vagas",
+    "descricao": "Casa de 3 dormitórios no João Berbel, com piscina no quintal e cozinha americana. Tem 1 banheiro, lavanderia coberta e garagem coberta para 2 carros.",
+    "ficha": { "Dormitórios": "3", "Banheiro": "1", "Garagem coberta": "2 carros", "Piscina": "Sim", "Cozinha": "Americana", "Lavanderia": "Coberta" },
+    "conversa": "a casa com piscina no João Berbel",
+    "tituloPagina": "Casa com piscina à venda no João Berbel, Cravinhos",
+    "descricaoPagina": "Casa à venda no João Berbel, em Cravinhos: 3 dormitórios, piscina, cozinha americana e garagem coberta para 2 carros. {preco}. Aceita financiamento.",
+    "fotos": [
+      { "arquivo": "casa-berbel.webp", "descricao": "Casa térrea com telhado de cerâmica, atrás de um muro bege com colunas vermelhas" }
+    ]
+  },
+  {
+    "id": "casa-jardim-alvorada-iptu-incluso",
+    "status": "alugado",
+    "negocio": "alugar",
+    "tipo": "casa",
+    "bairro": "jardim-alvorada",
+    "publicado": "2026-08-19",
+    "titulo": "Casa no Jardim Alvorada",
+    "resumo": "2 dormitórios, 1 banheiro",
+    "descricao": "Casa de 2 dormitórios, com 1 banheiro e garagem descoberta. Alugada em agosto de 2026.",
+    "ficha": { "Dormitórios": "2", "Banheiro": "1", "Garagem": "Descoberta" },
+    "conversa": "a casa no Jardim Alvorada",
+    "descricaoPaginaEncerrado": "Esta casa de 2 dormitórios no Jardim Alvorada, em Cravinhos, já foi alugada. Veja os outros imóveis anunciados ou diga o que você procura.",
+    "fotos": [
+      { "arquivo": "casa-alvorada-alugada.webp", "descricao": "Área externa da casa, com porta de vidro, beiral de madeira e muro bege" }
+    ]
+  }
+]
