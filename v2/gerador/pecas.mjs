@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { cru, html, json } from './html.mjs';
 import { linkZap, msg } from '../js/regras.js';
+import { mapaBairro } from './mapa.mjs';
 
 export const OSM = 'https://www.openstreetmap.org/copyright';
 const COR = cru('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3S3.5 15.2 3.5 9.1A4.6 4.6 0 0 1 12 6.6a4.6 4.6 0 0 1 8.5 2.5c0 6.1-8.5 11.2-8.5 11.2z"/></svg>');
@@ -21,10 +22,10 @@ export const botaoSalvar = (i) =>
 export const foto = (f, raiz, largura, extra = 'loading="lazy"') =>
   html`<img src="${raiz}${f.src}" width="${largura}" height="${Math.round((largura * f.h) / f.w)}" alt="${f.descricao}" decoding="async" ${cru(extra)}>`;
 
-export function cartao(i, raiz, largura, nivel = 'h4') {
-  const f = i.fotos[0];
+export function cartao(d, i, raiz, largura, nivel = 'h3') {
+  const f = i.fotos[0], estreita = f.w < 300; // foto pequena divide o quadro com o mapa do bairro
   const t = html`<a href="${raiz}${i.caminho}">${i.titulo}</a>`;
-  return html`<li class="im" data-id="${i.id}"${!i.encerrado && html` data-publicado="${i.publicado}"`}><div class="foto">${foto(f, raiz, Math.min(largura, f.w))}</div><div class="tx"><p class="selos">${selo(i)}</p>${!i.encerrado && html`<p class="preco">${i.valor}${i.nota && html` <small>${i.nota}</small>`}</p>`}${nivel === 'h3' ? html`<h3 class="nome">${t}</h3>` : html`<h4 class="nome">${t}</h4>`}<p class="res">${i.resumo}</p>${!i.encerrado && botaoSalvar(i)}</div></li>`;
+  return html`<li class="im" data-id="${i.id}"${!i.encerrado && html` data-publicado="${i.publicado}"`}><div class="foto${estreita && !i.encerrado ? ' estreita' : ''}">${foto(f, raiz, Math.min(largura, f.w))}${estreita && !i.encerrado && mapaBairro(d.mapa, i.bairro, raiz)}</div><div class="tx"><p class="selos">${selo(i)}</p>${!i.encerrado && html`<p class="preco">${i.valor}${i.nota && html` <small>${i.nota}</small>`}</p>`}${nivel === 'h3' ? html`<h3 class="nome">${t}</h3>` : html`<h4 class="nome">${t}</h4>`}<p class="res">${i.resumo}</p>${!i.encerrado && botaoSalvar(i)}</div></li>`;
 }
 
 export function pagina(d, p) {

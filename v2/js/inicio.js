@@ -5,10 +5,13 @@ import { achadosNoBairro, linkZap, msg, nImoveis, ORDENS, passa, TIPOS } from '.
 // Sem imóvel anunciado não há busca na página.
 if ($('#busca')) ligarBusca();
 
+// A abertura anima uma vez só: sem isto, mudar o zoom faria os marcos animarem de novo.
+setTimeout(() => document.documentElement.classList.remove('abre-cidade'), 2600);
+
 function ligarBusca() {
   const mapa = $('#mapa'), busca = $('#busca'), bandeja = $('#bandeja'), topo = $('#topo');
   const placas = $$('.placa[data-b]', mapa);
-  const grupos = $$('.grupo[data-bairro]').map((g) => ({ g, id: g.dataset.bairro, itens: $$('.im', g) }));
+  const rua = $('#rua'), cartoes = $$('.im', rua), anuncie = $('.anuncie', rua);
   const filtro = { quero: '', tipo: '', dorm: 0, bairro: '' };
   const PADRAO = { ...filtro };
   const ordem = $('#ordem');
@@ -71,20 +74,10 @@ function ligarBusca() {
     if (anuncia) $('#achados').textContent = n ? (n === 1 ? '1 imóvel encontrado' : `${n} imóveis encontrados`) : 'Nenhum imóvel encontrado';
 
     const lugar = new Map(lista.map((i, k) => [i.id, k]));
-    const onde = (c) => lugar.get(c.dataset.id);
-    if (ordem) {
-      const primeiro = ({ itens }) => Math.min(...itens.map((c) => onde(c) ?? Infinity));
-      grupos.sort((x, y) => primeiro(x) - primeiro(y) || 0);
-      $('#grupos').prepend(...grupos.map(({ g }) => g));
-    }
-    for (const { g, itens } of grupos) {
-      const vis = itens.filter((c) => lugar.has(c.dataset.id));
-      if (ordem) vis.sort((x, y) => onde(x) - onde(y));
-      $('.rua', g).replaceChildren(...vis);
-      g.hidden = !vis.length;
-      g.className = `grupo n${Math.min(vis.length, 3)}`;
-      $('.g p', g).textContent = nImoveis(vis.length);
-    }
+    const vis = cartoes.filter((c) => lugar.has(c.dataset.id));
+    if (ordem) vis.sort((x, y) => lugar.get(x.dataset.id) - lugar.get(y.dataset.id));
+    rua.replaceChildren(...vis, anuncie);
+    rua.hidden = !n;
     const nada = $('#nada'), passado = $('#passado');
     if (nada) nada.hidden = n > 0;
     if (passado) passado.hidden = ativo;

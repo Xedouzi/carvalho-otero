@@ -30,7 +30,7 @@ const doInicio = (b) => {
   return html`<style>
 .cid{position:absolute;width:850px;left:395px;top:-80px}.cid svg{width:100%;overflow:visible}.cid .placa{font-size:27px;padding:12px 16px!important}
 h1{position:absolute;left:56px;top:300px;font-size:74px;width:480px}.og>img{position:absolute;left:56px;top:56px;width:300px}.placa{max-width:none!important;white-space:nowrap}.osm-og{position:absolute;left:58px;bottom:24px;font-size:18px;line-height:1.2;color:#4a5d6a}
-</style><div class="og"><div class="cid"><svg viewBox="${m.vb.join(' ')}"><path fill="none" stroke="#8ea2b0" stroke-width="3" d="${m.rodovia}"/><g fill="#184971">${m.aneis.map((x) => html`<path d="${x}"/>`)}</g>${com.map((x) => html`<path fill="#b6d433" d="${m.bairros[x.id].d}"/>`)}</svg>${com.map((x) => html`<span class="placa parada" style="left:${px(m, x.placa[0])};top:${py(m, x.placa[1])}">${x.nome}</span>`)}</div><img src="${b}img/logo.svg"><h1>Imóveis em Cravinhos, bairro por bairro</h1><span class="osm-og">Mapa: © colaboradores do OpenStreetMap</span></div>`;
+</style><div class="og"><div class="cid"><svg viewBox="${m.vb.join(' ')}"><path fill="none" stroke="#8ea2b0" stroke-width="3" d="${m.rodovia}"/><g fill="#184971">${m.aneis.map((x) => html`<path d="${x}"/>`)}</g>${com.map((x) => html`<path fill="#f28c3f" d="${m.bairros[x.id].d}"/>`)}</svg>${com.map((x) => html`<span class="placa parada" style="left:${px(m, x.placa[0])};top:${py(m, x.placa[1])}">${x.nome}</span>`)}</div><img src="${b}img/logo.svg"><h1>Imóveis em Cravinhos, bairro por bairro</h1><span class="osm-og">Mapa: © colaboradores do OpenStreetMap</span></div>`;
 };
 
 const alvos = [{ id: 'inicio' }, ...d.imoveis].filter((x) => !so || x.id === so);

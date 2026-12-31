@@ -43,7 +43,7 @@ ${i.encerrado
 <section class="janela" aria-label="Localização: ${i.nomeBairro}, Cravinhos"><div class="vista">${mapaBairro(mapa, i.bairro, raiz)}<span class="placa parada">${i.nomeBairro}</span><a class="osm" href="${OSM}">© colaboradores do OpenStreetMap</a></div><p class="aviso">${onde} <span class="credito">Mapa: <a href="${OSM}">© colaboradores do OpenStreetMap</a></span></p></section></div>
 ${corpoImovel}
 ${i.temPreco && !alugar && simulador(i)}
-${outros.length > 0 && html`<section class="outros faixa"><h2>${outros.every((x) => x.negocio === i.negocio) ? (alugar ? 'Outros imóveis para alugar' : 'Outros imóveis à venda') : 'Outros imóveis em Cravinhos'}</h2><ul>${outros.map((x) => cartao(x, raiz, 220, 'h3'))}</ul></section>`}`;
+${outros.length > 0 && html`<section class="outros faixa"><h2>${outros.every((x) => x.negocio === i.negocio) ? (alugar ? 'Outros imóveis para alugar' : 'Outros imóveis à venda') : 'Outros imóveis em Cravinhos'}</h2><ul>${outros.map((x) => cartao(d, x, raiz, 220))}</ul></section>`}`;
 
   return pagina(d, {
     raiz,

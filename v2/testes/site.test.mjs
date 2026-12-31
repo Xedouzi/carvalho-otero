@@ -325,6 +325,6 @@ test('tema: página clara, sem bloquear o escuro automático do navegador', () =
   const pagina = ler('index.html'), css = ler('css/site.css');
   assert.doesNotMatch(pagina, /darkreader-lock|name="color-scheme"/);
   assert.doesNotMatch(css, /:root\{[^}]*color-scheme/);
-  assert.match(css, /\.logo,[^{]*\.carmelo,[^{]*\{color-scheme:only light\}/, 'verde, placas e logo não podem ser invertidos');
+  assert.match(css, /\.logo,[^{]*\.carmelo,[^{]*\{color-scheme:only light\}/, 'laranja, placas e logo não podem ser invertidos');
   assert.match(pagina, /<g id="logo">/);
 });
