@@ -51,5 +51,5 @@ export function mapaBairro(m, id, raiz) {
   const c = m.bairros[id].caixa;
   const w = (c[2] - c[0]) / 0.62, h = (c[3] - c[1]) / 0.62;
   const vb = [(c[0] + c[2]) / 2 - w / 2, (c[1] + c[3]) / 2 - h / 2, w, h].map((n) => n.toFixed(1));
-  return html`<svg class="bairro" viewBox="${vb.join(' ')}" style="--w:${w.toFixed(0)}" aria-hidden="true"><image href="${raiz}img/mapa.svg" x="${FUNDO[0]}" y="${FUNDO[1]}" width="${FUNDO[2]}" height="${FUNDO[3]}"/><path fill="#f28c3f" d="${m.bairros[id].d}"/></svg>`;
+  return html`<svg class="bairro" viewBox="${vb.join(' ')}" style="--w:${w.toFixed(0)}" aria-hidden="true"><image href="${raiz}img/mapa.svg" x="${FUNDO[0]}" y="${FUNDO[1]}" width="${FUNDO[2]}" height="${FUNDO[3]}"/><path fill="#184971" d="${m.bairros[id].d}"/></svg>`;
 }
